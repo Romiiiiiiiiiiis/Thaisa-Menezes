@@ -1,0 +1,32 @@
+@charset "utf-8";
+/* CSS Document */
+body {
+    background-color: #ffffcc;
+}
+h1 {
+    font-family: arial;
+    text-align: center;
+    color: #EB9496;
+    font-weight: 1000;
+}
+h2 {
+    color: #EB9496;
+    font-family: arial;
+}
+table {
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #EAD6D7;
+}
+    h4 {
+    font-family: arial;
+}
+img {
+    width: 400px;
+    height: 400px;
+}
+.img1 {
+    width: 500px;
+    height: 400px;
+}
